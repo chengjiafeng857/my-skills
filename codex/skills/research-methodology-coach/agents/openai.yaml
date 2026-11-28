@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Methodology Coach"
+  short_description: "Ask and answer better research questions"
+  default_prompt: "Use $research-methodology-coach to help me understand this confusing method and suggest the next good questions to ask."

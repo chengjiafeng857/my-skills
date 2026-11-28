@@ -1,0 +1,4 @@
+interface:
+  display_name: "Remote Training Monitor"
+  short_description: "Plan, monitor, gate, and recover training jobs"
+  default_prompt: "Use $remote-training-monitor to handle this job request within its approved monitoring and recovery scope."

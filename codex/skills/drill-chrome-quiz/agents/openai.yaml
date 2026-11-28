@@ -1,0 +1,4 @@
+interface:
+  display_name: "Drill Chrome Quiz"
+  short_description: "Handle Drill quiz sections, uploads, and screenshots in Chrome"
+  default_prompt: "Use $drill-chrome-quiz to fill this Drill quiz section by section, handle any uploads/screenshots carefully, and do not submit it."

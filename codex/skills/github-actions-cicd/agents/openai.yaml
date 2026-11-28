@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub Actions CI/CD"
+  short_description: "Set up minimal GitHub Actions deploy pipelines"
+  default_prompt: "Use $github-actions-cicd to set up a minimal deploy-on-push pipeline for this repo."

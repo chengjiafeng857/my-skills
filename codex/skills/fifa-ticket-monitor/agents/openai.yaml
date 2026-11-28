@@ -1,0 +1,4 @@
+interface:
+  display_name: "FIFA Ticket Monitor"
+  short_description: "Monitor FIFA tickets against your criteria"
+  default_prompt: "Use $fifa-ticket-monitor to check FIFA World Cup 2026 ticket availability and report eligible options."
